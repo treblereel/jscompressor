@@ -51,7 +51,7 @@
         <quarkus.platform.group-id>io.quarkus.platform</quarkus.platform.group-id>
         <quarkus.platform.version>3.39.4</quarkus.platform.version>
 
-        <closure-compiler.version>v20260915</closure-compiler.version>
+        <closure-compiler.version>v20261206</closure-compiler.version>
         <commons-io.version>2.22.0</commons-io.version>
 
         <surefire-plugin.version>3.6.0</surefire-plugin.version>
